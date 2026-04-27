@@ -1,0 +1,86 @@
+/* page background */
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+/* the white box that holds the form */
+.form-card {
+    width: 400px;
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 40px;
+    margin: 100px auto;
+}
+
+/* heading inside the card */
+.form-card h2 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+/* small text below heading */
+.form-card p {
+    text-align: center;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+/* labels above each input */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* all input boxes */
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+/* input when clicked */
+input:focus {
+    outline: none;
+    border-color: #1a73e8;
+}
+
+/* submit button */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* error message box */
+.error-msg {
+    background-color: #ffe0e0;
+    color: red;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* link at the bottom */
+.bottom-link {
+    text-align: center;
+    margin-top: 20px;
+    color: gray;
+}
+
+.bottom-link a {
+    color: #1a73e8;
+}
+
+/* make django form inputs full width */

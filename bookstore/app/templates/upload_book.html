@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+
+        <h2 class="mb-4">Upload a Book</h2>
+
+        <form method="POST" enctype="multipart/form-data">
+            {% csrf_token %}
+
+            <div class="mb-3">
+                <label>Title</label>
+                {{ form.title }}
+            </div>
+
+            <div class="mb-3">
+                <label>Author</label>
+                {{ form.author }}
+            </div>
+
+            <div class="mb-3">
+                <label>Price</label>
+                {{ form.price }}
+            </div>
+
+            <div class="mb-3">
+                <label>Cover Image</label>
+                {{ form.cover_image }}
+            </div>
+
+            <button type="submit" class="btn btn-success">Upload Book</button>
+
+        </form>
+
+    </div>
+</div>
+
+{% endblock %}
